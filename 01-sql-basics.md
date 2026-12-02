@@ -404,7 +404,7 @@ WHERE e.department = 'IT';
 
 ---
 
-## ✅ Practice Questions (Solve These!)
+##  Practice Questions (Solve These!)
 
 1. Display all unique cities from the `employees` table.
 2. Find employees in the IT department earning more than 55000.
